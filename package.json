@@ -1,6 +1,6 @@
 {
   "name": "toggl-project-bot",
-  "version": "0.0.111",
+  "version": "0.0.112",
   "private": true,
   "license": "GPL-3.0-only",
   "scripts": {
